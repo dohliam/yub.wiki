@@ -12,7 +12,7 @@ Below are step-by-step guidelines for making yub.js your default search engine i
 * You're done!
 
 ## Firefox
-* As of Firefox 23, the ability to easily specify arbitrary search engines to use as default in Firefox has been removed, and users are being encouraged to use keyword searches and OpenSearch plugins instead. (For details on this, see Issue #2.)
+* As of Firefox 23, the ability to easily specify arbitrary search engines to use as default in Firefox has been removed, and users are being encouraged to use keyword searches and OpenSearch plugins instead. (For details on this, see [Issue #3](/dohliam/yub/issues/3).)
 
 Yub.js comes with a sample OpenSearch plugin that allows for auto-discoverability in Firefox. This will work out-of-the-box if you want to use [the official yub.js homepage](https://dohliam.github.io/yub/) as your default search engine. To change the default to a different installation of yub.js, see the section below on _Customizing the OpenSearch plugin_.
 
