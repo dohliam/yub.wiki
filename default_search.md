@@ -5,11 +5,11 @@ Below are step-by-step guidelines for making yub.js your default search engine i
 ## Default search vs. keyword search
 Using a keyword like `y` for yub.js you can perform searches from your browser address bar, e.g.:
 
-*`y g search terms` to search for "search terms" in Google
+* `y g search terms` to search for "search terms" in Google
 
 Setting yub.js as your default search engine means you can skip the keyword (`y`) and use yub.js commands directly from your address bar without needing to load the yub.js homepage. So the search above could be simply entered as:
 
-*`g search terms`
+* `g search terms`
 
 Essentially, setting yub.js as default makes your address bar (or "AwesomeBar", "Omnibox", etc) into a web commandline.
 
