@@ -24,3 +24,17 @@ Yub.js comes with a sample OpenSearch plugin that allows for auto-discoverabilit
 * Click on `Add "yub.js"` to add yub.js to the list of search engines
 * Now go into "Change Search Settings" and under __Default Search Engine__ select "yub.js"
 * You're done!
+
+### Customizing the OpenSearch plugin
+By default, the OpenSearch bundled with yub.js points to the homepage at https://dohliam.github.io/yub/. Instructions for customizing the plugin to use a version of yub.js installed in a different location are below.
+
+* The plugin settings are located in an xml [OpenSearch description document](http://www.opensearch.org/Specifications/OpenSearch/1.1#OpenSearch_description_document) located in the root directory, called "xml"
+* The quickest and easiest way to change the plugin target search address is to change the URL on line 6 of the xml file, i.e.:
+  * `template="https://dohliam.github.io/yub/?{searchTerms}" />`
+  * change `https://dohliam.github.io/yub/` to the location of your yub installation
+* Save the file and upload to the host server if necessary
+* Reload the page and install the plugin following the steps in section _Adding yub.js to the Firefox Search Bar_ above
+* Note: this does not appear to work for installations of yub.js accessed through the local filesystem (i.e., using `file://` rather than `http://`)
+
+### Installing on Firefox Mobile
+(untested)
