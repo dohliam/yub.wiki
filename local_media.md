@@ -1,0 +1,27 @@
+# Singapore
+* _Berita Harian_
+* _zbCOMMA / 早报逗号_
+* _Lianhe Wanbao / 联合晚报_
+* _Lianhe Zaobao / 联合早报_
+* _My Paper / 我报_
+* _Tamil Murasu_
+* _Business Times_
+* _The New Paper_
+* _The Straits Times_
+* _TODAY_
+* _Pravasi Express_
+
+```json
+  {"n":"sgbh", "a":"http://www.beritaharian.sg/sitesearch?key=%s", "d":"http://www.beritaharian.sg/", "f":"Berita Harian"},
+  {"n":"sgzbc", "a":"http://www.zbcomma.sg/?s=%s", "d":"http://www.zbcomma.sg/", "f":"早报逗号 / zbCOMMA"},
+  {"n":"sgwb", "a":"http://www.wanbao.com.sg/sitesearch?key=%s", "d":"http://www.wanbao.com.sg/", "f":"联合晚报 / Lianhe Wanbao"},
+  {"n":"sgzb", "a":"http://www.zaobao.com.sg/search/site/%s", "d":"http://www.zaobao.com.sg/", "f":"联合早报 / Lianhe Zaobao"},
+  {"n":"sgmp", "a":"http://mypaper.sg/search?key=%s", "d":"http://mypaper.sg/", "f":"我报 / My Paper"},
+  {"n":"sgsm", "a":"", "d":"http://blog.omy.sg/shinmin/", "f":"新明日报 / Shin Min Daily News"},
+  {"n":"sgtm", "a":"http://www.tamilmurasu.com.sg/search/node/%s", "d":"http://www.tamilmurasu.com.sg/", "f":"Tamil Murasu"},
+  {"n":"sgbt", "a":"http://www.businesstimes.com.sg/search/%s?page=1&filter=headline_en%2Cbody_en", "d":"http://www.businesstimes.com.sg/", "f":"Business Times"},
+  {"n":"sgtnp", "a":"http://www.tnp.sg/sitesearch?key=%s", "d":"http://www.tnp.sg/", "f":"The New Paper"},
+  {"n":"sgst", "a":"http://www.straitstimes.com/search?searchkey=%s", "d":"http://www.straitstimes.com/", "f":"The Straits Times"},
+  {"n":"sgto", "a":"", "d":"http://www.todayonline.com/", "f":"TODAY"},
+  {"n":"sgpe", "a":"", "d":"http://www.pravasiexpress.com/", "f":"Pravasi Express"},
+```
