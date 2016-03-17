@@ -48,6 +48,6 @@
 ```json
   {"n":"kedn", "a":"","d":"http://www.nation.co.ke/","f":"Daily Nation"},
   {"n":"kestd", "a":"http://www.standardmedia.co.ke/?searchtext=%s","d":"http://www.standardmedia.co.ke/","f":"The Standard"},
-  {"n":"kesta", "a":"http://www.standardmedia.co.ke/?searchtext=%s","d":"http://www.standardmedia.co.ke/","f":"The Star"},
+  {"n":"kesta", "a":"http://www.the-star.co.ke/search?k=%s","d":"http://www.the-star.co.ke/","f":"The Star"},
   {"n":"ketl", "a":"","d":"http://digitaledition.nationmedia.com/?xml=TaifaLeo#folio=1","f":"Taifa Leo"},
 ```
