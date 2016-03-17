@@ -1,3 +1,17 @@
+# Norway
+* _NRK Nyheter_
+* _Dagbladet Nyheter_
+* _Aftenposten_
+* _Verdens Gang_
+
+```json
+  {"n":"nrk", "a":"http://www.nrk.no/sok/?q=%s", "d":"NRK Nyheter", "f":"http://www.nrk.no/"},
+  {"n":"dbn", "a":"http://www.dagbladet.no/tekstarkiv/?q=%s", "d":"Dagbladet Nyheter", "f":"http://www.dagbladet.no/"},
+  {"n":"apn", "a":"http://www.aftenposten.no/sok/?query=%s", "d":"Aftenposten", "f":"http://www.aftenposten.no/"},
+  {"n":"vgn", "a":"http://www.vg.no/sok?q=%s", "d":"Verdens Gang", "f":"http://www.vg.no/"},
+```
+
+
 # Singapore
 * _Berita Harian_
 * _zbCOMMA / 早报逗号_
