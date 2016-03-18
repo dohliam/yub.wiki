@@ -1,3 +1,32 @@
+# Kenya
+* _Daily Nation_
+* _The Standard_
+* _The Star_
+* _Taifa Leo_
+* _The East African_
+* _Business Daily Africa_
+* _The African Executive_
+* _Capital FM_
+* _Citizen TV_
+* _Kenya Television Network_
+* _NTV_
+* _KBC TV_
+
+```json
+  {"n":"kedn", "a":"","d":"http://www.nation.co.ke/","f":"Daily Nation"},
+  {"n":"kestd", "a":"http://www.standardmedia.co.ke/?searchtext=%s","d":"http://www.standardmedia.co.ke/","f":"The Standard"},
+  {"n":"kesta", "a":"http://www.the-star.co.ke/search?k=%s","d":"http://www.the-star.co.ke/","f":"The Star"},
+  {"n":"ketl", "a":"","d":"http://digitaledition.nationmedia.com/?xml=TaifaLeo#folio=1","f":"Taifa Leo"},
+  {"n":"ketea", "a":"", "d":"The East African", "f":"http://www.theeastafrican.co.ke/"},
+  {"n":"kebd", "a":"", "d":"Business Daily Africa", "f":"http://www.businessdailyafrica.com/"},
+  {"n":"ketae", "a":"", "d":"The African Executive", "f":"http://africanexecutive.com/"},
+  {"n":"kecfm", "a":"http://www.capitalfm.co.ke/search/?q=%s", "d":"Capital FM", "f":"http://www.capitalfm.co.ke/"},
+  {"n":"kectv", "a":"http://citizentv.co.ke/archives/?key=%s", "d":"Citizen TV", "f":"http://citizentv.co.ke/"},
+  {"n":"kektn", "a":"http://www.standardmedia.co.ke/ktnhome/search?q=%s", "d":"Kenya Television Network", "f":"http://www.standardmedia.co.ke/ktnhome/"},
+  {"n":"kentv", "a":"", "d":"NTV", "f":"http://ntv.nation.co.ke/"},
+  {"n":"kekbc", "a":"http://kbctv.co.ke/?s=%s", "d":"KBC TV", "f":"http://www.kbc.co.ke/"},
+```
+
 # Norway
 * _NRK Nyheter_
 * _Dagbladet Nyheter_
@@ -38,16 +67,4 @@
   {"n":"sgst", "a":"http://www.straitstimes.com/search?searchkey=%s", "d":"http://www.straitstimes.com/", "f":"The Straits Times"},
   {"n":"sgto", "a":"", "d":"http://www.todayonline.com/", "f":"TODAY"},
   {"n":"sgpe", "a":"", "d":"http://www.pravasiexpress.com/", "f":"Pravasi Express"},
-```
-# Kenya
-* _Daily Nation_
-* _The Standard_
-* _The Star_
-* _Taifa Leo_
-
-```json
-  {"n":"kedn", "a":"","d":"http://www.nation.co.ke/","f":"Daily Nation"},
-  {"n":"kestd", "a":"http://www.standardmedia.co.ke/?searchtext=%s","d":"http://www.standardmedia.co.ke/","f":"The Standard"},
-  {"n":"kesta", "a":"http://www.the-star.co.ke/search?k=%s","d":"http://www.the-star.co.ke/","f":"The Star"},
-  {"n":"ketl", "a":"","d":"http://digitaledition.nationmedia.com/?xml=TaifaLeo#folio=1","f":"Taifa Leo"},
 ```
