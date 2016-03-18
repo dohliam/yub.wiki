@@ -1,3 +1,46 @@
+# Germany
+* _Deutsche Welle_
+* _Die Zeit_
+* _Süddeutsche Zeitung_
+* _Frankfurter Allgemeine Zeitung_
+* _Die Welt_
+* _Handelsblatt_
+* _Der Tagesspiegel_
+* _Der Spiegel_
+* _Stern_
+* _Focus_
+* _Wirtschaftswoche_
+* _Cicero_
+* _Bild_
+* _Express_
+* _tz_
+* _B.Z._
+* _Berliner Kurier_
+* _Hamburger Morgenpost_
+* _Abendzeitung_
+
+```json
+  {"n":"dedw", "a":"http://www.dw.com/", "d":"Deutsche Welle", "f":"http://www.dw.de/search/german/%s/category/9077/"},
+  {"n":"dedz", "a":"http://www.zeit.de/index", "d":"Die Zeit", "f":"http://www.zeit.de/suche/index?q=%s"},
+  {"n":"desz", "a":"http://www.sueddeutsche.de/", "d":"Süddeutsche Zeitung", "f":"http://www.sueddeutsche.de/news?search=%s"},
+  {"n":"defaz", "a":"http://www.faz.net/", "d":"Frankfurter Allgemeine Zeitung", "f":"http://www.faz.net/suche/?query=%s"},
+  {"n":"dedw", "a":"http://www.welt.de/", "d":"Die Welt", "f":""},
+  {"n":"dehb", "a":"http://www.handelsblatt.com/", "d":"Handelsblatt", "f":"http://www.handelsblatt.com/suche/?sw=%s"},
+  {"n":"dets", "a":"http://www.tagesspiegel.de/", "d":"Der Tagesspiegel", "f":"http://www.tagesspiegel.de/suchergebnis/?sw=%s"},
+  {"n":"deds", "a":"http://www.spiegel.de/", "d":"Der Spiegel", "f":"http://www.spiegel.de/suche/index.html?suchbegriff=%s"},
+  {"n":"dest", "a":"http://www.stern.de/", "d":"Stern", "f":"http://www.stern.de/action/3000116/search?query=%s"},
+  {"n":"defo", "a":"http://www.focus.de/", "d":"Focus", "f":"http://www.focus.de/suche/%s/"},
+  {"n":"deww", "a":"http://www.wiwo.de/", "d":"Wirtschaftswoche", "f":"http://www.wiwo.de/suche/?sw=%s"},
+  {"n":"deci", "a":"http://www.cicero.de/", "d":"Cicero", "f":""},
+  {"n":"debild", "a":"http://www.bild.de/suche.bild.html?query=%s", "d":"Bild", "f":"http://www.bild.de/"},
+  {"n":"deexpress", "a":"http://www.express.de/action/express/4484314/search?query=%s", "d":"Express", "f":"http://www.express.de/"},
+  {"n":"detz", "a":"http://www.tz.de/suche/?qr=%s", "d":"tz", "f":"http://www.tz.de/"},
+  {"n":"debz", "a":"", "d":"B.Z.", "f":"http://www.bz-berlin.de/"},
+  {"n":"debk", "a":"http://www.berliner-kurier.de/action/berliner-kurier/4484314/search?query=%s", "d":"Berliner Kurier", "f":"http://www.berliner-kurier.de/"},
+  {"n":"demp", "a":"http://www.mopo.de/action/mopo/23044568/search?query=%s", "d":"Hamburger Morgenpost", "f":"http://www.mopo.de/"},
+  {"n":"deaz", "a":"http://www.abendzeitung-muenchen.de/suche.html?_charset_=UTF-8&searchText=%s", "d":"Abendzeitung", "f":"http://www.abendzeitung-muenchen.de/"},
+```
+
 # Kenya
 * _Daily Nation_
 * _The Standard_
