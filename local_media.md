@@ -56,10 +56,10 @@
 * _KBC TV_
 
 ```json
-  {"n":"kedn", "a":"","d":"http://www.nation.co.ke/","f":"Daily Nation"},
-  {"n":"kestd", "a":"http://www.standardmedia.co.ke/?searchtext=%s","d":"http://www.standardmedia.co.ke/","f":"The Standard"},
-  {"n":"kesta", "a":"http://www.the-star.co.ke/search?k=%s","d":"http://www.the-star.co.ke/","f":"The Star"},
-  {"n":"ketl", "a":"","d":"http://digitaledition.nationmedia.com/?xml=TaifaLeo#folio=1","f":"Taifa Leo"},
+  {"n":"kedn", "a":"","f":"http://www.nation.co.ke/","d":"Daily Nation"},
+  {"n":"kestd", "a":"http://www.standardmedia.co.ke/?searchtext=%s","f":"http://www.standardmedia.co.ke/","d":"The Standard"},
+  {"n":"kesta", "a":"http://www.the-star.co.ke/search?k=%s","f":"http://www.the-star.co.ke/","d":"The Star"},
+  {"n":"ketl", "a":"","f":"http://digitaledition.nationmedia.com/?xml=TaifaLeo#folio=1","d":"Taifa Leo"},
   {"n":"ketea", "a":"", "d":"The East African", "f":"http://www.theeastafrican.co.ke/"},
   {"n":"kebd", "a":"", "d":"Business Daily Africa", "f":"http://www.businessdailyafrica.com/"},
   {"n":"ketae", "a":"", "d":"The African Executive", "f":"http://africanexecutive.com/"},
