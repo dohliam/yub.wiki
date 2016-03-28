@@ -58,3 +58,27 @@ To see an example of a skin using a background image, take a look at [mountainla
         padding: 1px 6px 1px 6px;
       }
 ```
+
+## ubuntu skin
+
+![ubuntu_screenshot](https://cloud.githubusercontent.com/assets/9295750/14069974/855fb96c-f455-11e5-8d5d-51ffcde760c4.jpg)
+
+* CSS: included in [default yub.js installation](https://github.com/dohliam/yub/tree/master/css)
+
+## fedora skin
+
+![fedora_screenshot](https://cloud.githubusercontent.com/assets/9295750/14069964/7c66bd4c-f455-11e5-8895-893dc2f2d232.jpg)
+
+* CSS: included in [default yub.js installation](https://github.com/dohliam/yub/tree/master/css)
+
+## lufthansa skin
+
+![lufthansa_screenshot](https://cloud.githubusercontent.com/assets/9295750/14069965/7f734938-f455-11e5-86d7-d8f17de258c8.jpg)
+
+* CSS: included in [default yub.js installation](https://github.com/dohliam/yub/tree/master/css)
+
+## redhat skin
+
+![redhat_screenshot](https://cloud.githubusercontent.com/assets/9295750/14069973/85491022-f455-11e5-9c28-28266426eb10.jpg)
+
+* CSS: included in [default yub.js installation](https://github.com/dohliam/yub/tree/master/css)
